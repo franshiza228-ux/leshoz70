@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школьное лесничество «БЕРЁЗКА»</title>
+    <style>
+        /* Общие стили */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            line-height: 1.6; 
+            color: #333; 
+            background-color: #ffffff;
+        }
+
+        /* Шапка сайта */
+        header { 
+            background: #2d5a27; 
+            color: white; 
+            padding: 1.5rem 1rem; 
+            text-align: center; 
+        }
+        header h1 { margin: 0; font-size: 1.8rem; }
+        header p { margin: 5px 0 0; opacity: 0.9; }
+
+        /* Навигация */
+        nav { 
+            background: #3e7b37; 
+            padding: 0.7rem; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a { 
+            color: white; 
+            margin: 0 15px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            transition: 0.3s;
+        }
+        nav a:hover { color: #d1ffc4; }
+        
+        /* Главный баннер (Hero Section) */
+        .hero { 
+            /* Усиленное затемнение фона для контраста */
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('img/forest.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 85vh; /* Занимает 85% высоты экрана */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 20px;
+            /* Тень делает текст выразительным на любом фоне */
+            text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8);
+        }
+
+        .hero-content h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        /* Кнопка */
+        .btn { 
+            background: #e67e22; 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: bold; 
+            font-size: 1.1rem;
+            transition: 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .btn:hover { 
+            background: #d35400; 
+            transform: scale(1.05);
+        }
+
+        /* Контейнер для контента */
+        .container { 
+            max-width: 1100px; 
+            margin: 40px auto; 
+            padding: 0 20px; 
+        }
+        
+        /* Блок статистики */
+        .stats { 
+            display: flex; 
+            flex-wrap: wrap;
+            justify-content: space-around; 
+            background: #f4f4f4; 
+            padding: 30px; 
+            border-radius: 15px; 
+            margin-bottom: 50px; 
+        }
+        .stat-item { text-align: center; margin: 10px; flex: 1; min-width: 200px; }
+        .stat-item h2 { color: #2d5a27; margin-bottom: 5px; font-size: 2.5rem; }
+        .stat-item p { font-weight: bold; color: #555; }
+
+        /* Карточки направлений */
+        .cards { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 25px; 
+        }
+        .card { 
+            border: 1px solid #eee; 
+            border-radius: 12px; 
+            overflow: hidden; 
+            transition: 0.3s; 
+            background: white;
+        }
+        .card:hover {
+
+transform: translateY(-10px); 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+        }
+        .card-content { padding: 25px; }
+        .card-content h3 { color: #2d5a27; margin-top: 0; }
+        
+        /* Подвал */
+        footer { 
+            background: #2d5a27; 
+            color: white; 
+            text-align: center; 
+            padding: 30px; 
+            margin-top: 60px; 
+        }
+
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 768px) {
+            .hero-content h2 { font-size: 2rem; }
+            .hero-content p { font-size: 1.1rem; }
+            nav a { margin: 0 7px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌲 МБОУ «Славкинская СШ»</h1>
+    <p>Школьное лесничество «БЕРЁЗКА»</p>
+</header>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="projects.html">Проекты</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="contacts.html">Контакты</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Растим лес и растем вместе с ним!</h2>
+        <p>Присоединяйся к команде юных лесников лесничества «БЕРЁЗКА»</p>
+        <a href="contacts.html" class="btn">Стать участником</a>
+    </div>
+</section>
+
+<div class="container">
+    <div class="stats">
+        <div class="stat-item">
+            <h2>1000+</h2>
+            <p>Деревьев посажено</p>
+        </div>
+        <div class="stat-item">
+            <h2>50</h2>
+            <p>Скворечников установлено</p>
+        </div>
+        <div class="stat-item">
+            <h2>10</h2>
+            <p>Мест отдыха очищено</p>
+        </div>
+    </div>
+
+    <h2 style="text-align: center; margin-bottom: 40px; font-size: 2rem; color: #2d5a27;">Наши направления работы</h2>
+    
+    <div class="cards">
+        <div class="card">
+            <div class="card-content">
+                <h3>🌱 Лесовосстановление</h3>
+                <p>Мы бережно собираем семена лесных культур, ухаживаем за саженцами в питомнике и участвуем в весенних посадках леса.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>🔍 Исследования</h3>
+                <p>Наши ученики изучают экосистему родного края, проводят мониторинг состояния деревьев и участвуют в научных конференциях.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>🔥 Профилактика</h3>
+                <p>Мы ведем активную работу по охране лесов от пожаров: распространяем листовки и проводим беседы о правилах поведения в лесу.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Школьное лесничество «БЕРЁЗКА». Все права защищены лесом.</p>
+</footer>
+
+</body>
+</html>
